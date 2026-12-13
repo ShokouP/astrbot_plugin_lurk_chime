@@ -1,0 +1,9 @@
+name: astrbot_plugin_lurk_chime
+desc: 群聊潜水接话、发言节流、语义提示与可配置表达风格
+version: 1.6.0
+author: Shokou
+display_name: Lurk Chime
+repo: https://github.com/ShokouP/astrbot_plugin_lurk_chime
+support_platforms:
+  - aiocqhttp
+astrbot_version: ">=4.0.0"

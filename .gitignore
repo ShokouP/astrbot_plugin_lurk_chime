@@ -1,0 +1,14 @@
+config.json
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.jsonl
+*.jsonl.*
+*.bak
+*.bak-*
+soda.enabled
+banter_state.json
+__pycache__/
+*.py[cod]
+.env

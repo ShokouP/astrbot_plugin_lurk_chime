@@ -1,0 +1,13 @@
+{
+  "groups": [],
+  "chance": 0.1,
+  "name_boost_chance": 0.6,
+  "name_keywords": [],
+  "min_interval_sec": 2700,
+  "max_per_day": 6,
+  "context_lines": 12,
+  "quiet_start": 23,
+  "quiet_end": 8,
+  "max_reply_len": 40,
+  "group_profiles": {}
+}
